@@ -1,0 +1,19 @@
+{
+  "name": "Falkfire – Dark Realms 0.005",
+  "short_name": "Dark Realms",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#090e12",
+  "theme_color": "#101619",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
